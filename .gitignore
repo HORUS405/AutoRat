@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.spec.bak
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tool runtime outputs
+templates/
+tempelate_database/
+
+# IDE & Editor files
+.vscode/
+.idea/
+tempCodeRunnerFile.*
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
